@@ -14,7 +14,6 @@ A IA é uma camada de automação e assistência sobre um processo SOC clássico
 O `risk_score`, a `classification` e o `mitre_attack` são **sempre**
 calculados/decididos por lógica determinística em Python — nunca pelo LLM.
 O LLM apenas narra/interpreta um resultado já decidido. Ver
-`DOCUMENTACAO.md` para a documentação técnica completa e
 `docs/SECURITY_MODEL.md` para os limites de segurança.
 
 ## Estado do projeto
@@ -226,8 +225,8 @@ LLM (sem ligação a um Manager real).
 
 ## Limitations
 
-Ver `DOCUMENTACAO.md` e `docs/SECURITY_MODEL.md` para os limites e detalhes
-operacionais do projeto.
+Ver `docs/SECURITY_MODEL.md` e `docs/WAZUH_WEBHOOK.md` para os limites e
+detalhes operacionais do projeto.
 
 ## Future Improvements
 
