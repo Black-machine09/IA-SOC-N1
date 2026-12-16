@@ -293,7 +293,6 @@ frontend/     frontend estático servido pela API
 config.py     configuração central
 README.md     resumo do projeto e estado das fases
 Dockerfile    imagem de deploy do frontend e backend
-INTERVIEW_DEMO.md  demonstração e roteiro de entrevista
 ```
 
 ## 17. Próximas melhorias possíveis
@@ -307,7 +306,6 @@ INTERVIEW_DEMO.md  demonstração e roteiro de entrevista
 
 ## 18. Referências internas
 
-- [`README.md`](README.md) — estado do projeto, resumo das fases e execução rápida.
-- [`INTERVIEW_DEMO.md`](INTERVIEW_DEMO.md) — roteiro de demonstração e limitações.
+- [`README.md`](README.md) — resumo do projeto, estado e execução rápida.
 - [`docs/SECURITY_MODEL.md`](docs/SECURITY_MODEL.md) — modelo de segurança.
 - [`docs/WAZUH_WEBHOOK.md`](docs/WAZUH_WEBHOOK.md) — configuração detalhada do webhook.

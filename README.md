@@ -14,8 +14,8 @@ A IA é uma camada de automação e assistência sobre um processo SOC clássico
 O `risk_score`, a `classification` e o `mitre_attack` são **sempre**
 calculados/decididos por lógica determinística em Python — nunca pelo LLM.
 O LLM apenas narra/interpreta um resultado já decidido. Ver
-`INTERVIEW_DEMO.md` para o argumento completo e `docs/SECURITY_MODEL.md`
-para os limites de segurança.
+`DOCUMENTACAO.md` para a documentação técnica completa e
+`docs/SECURITY_MODEL.md` para os limites de segurança.
 
 ## Estado do projeto
 
@@ -32,7 +32,6 @@ para os limites de segurança.
 | 8 | Segurança + audit logs | ✅ Concluída |
 | 9 | Testes | ✅ Testes existentes + cobertura do webhook |
 | 10 | Integração Wazuh | ✅ Receiver autenticado e custom integration; validação real no laboratório pendente |
-| 11 | Demo de entrevista | ✅ Concluída — ver `INTERVIEW_DEMO.md` |
 
 ## Arquitetura
 
@@ -76,7 +75,6 @@ soc_ai_triage/
 │   ├── run_wazuh_webhook.py   serviço receiver
 │   └── wazuh_custom_integration.py  emissor para o Wazuh Manager
 ├── tests/                    testes automatizados (laboratório + webhook)
-├── INTERVIEW_DEMO.md         guia completo para a entrevista
 ├── requirements.txt, .env.example, .gitignore
 ```
 
@@ -168,7 +166,7 @@ só atribui uma técnica quando há evidência real na cadeia correlacionada
 ## AI Agent
 
 `agents/soc_agent.py::SOCTriageAgent.run_triage()` executa o pipeline
-completo (ver `INTERVIEW_DEMO.md` secção 3). O LLM (`providers/`) só entra
+completo. O LLM (`providers/`) só entra
 depois de risco/classificação/MITRE já decididos — ver
 `agents/prompts.py` para as regras anti-invenção impostas ao modelo.
 
@@ -228,7 +226,8 @@ LLM (sem ligação a um Manager real).
 
 ## Limitations
 
-Ver `INTERVIEW_DEMO.md` secção 11.
+Ver `DOCUMENTACAO.md` e `docs/SECURITY_MODEL.md` para os limites e detalhes
+operacionais do projeto.
 
 ## Future Improvements
 
