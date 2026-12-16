@@ -1,0 +1,27 @@
+{
+  "ip_reputation": [
+    {
+      "ip": "185.220.101.47",
+      "reputation": "malicious",
+      "category": "TOR Exit Node / Credential Attack Source",
+      "source": "internal_threat_feed",
+      "confidence": "high"
+    },
+    {
+      "ip": "45.155.205.233",
+      "reputation": "malicious",
+      "category": "Known Brute Force Infrastructure",
+      "source": "internal_threat_feed",
+      "confidence": "high"
+    },
+    {
+      "ip": "10.10.9.5",
+      "reputation": "trusted",
+      "category": "Internal Authorized Scanner",
+      "source": "asset_inventory",
+      "confidence": "high"
+    }
+  ],
+  "domain_reputation": [],
+  "hash_reputation": []
+}

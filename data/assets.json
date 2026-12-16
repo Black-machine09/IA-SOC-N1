@@ -1,0 +1,42 @@
+[
+  {
+    "hostname": "SRV-AD01",
+    "ip": "10.10.1.10",
+    "type": "Domain Controller",
+    "criticality": "critical",
+    "os": "Windows Server 2019",
+    "owner_department": "IT"
+  },
+  {
+    "hostname": "WKS-FIN-042",
+    "ip": "10.10.5.42",
+    "type": "Workstation",
+    "criticality": "medium",
+    "os": "Windows 11",
+    "owner_department": "Finance"
+  },
+  {
+    "hostname": "WKS-SALES-017",
+    "ip": "10.10.6.17",
+    "type": "Workstation",
+    "criticality": "low",
+    "os": "Windows 11",
+    "owner_department": "Sales"
+  },
+  {
+    "hostname": "SRV-WEB01",
+    "ip": "10.10.2.20",
+    "type": "Web Server",
+    "criticality": "high",
+    "os": "Ubuntu 22.04",
+    "owner_department": "IT"
+  },
+  {
+    "hostname": "SRV-SCANNER01",
+    "ip": "10.10.9.5",
+    "type": "Security Tooling",
+    "criticality": "low",
+    "os": "Ubuntu 22.04",
+    "owner_department": "IT Security"
+  }
+]

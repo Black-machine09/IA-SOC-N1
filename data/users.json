@@ -1,0 +1,40 @@
+[
+  {
+    "username": "jsantos",
+    "full_name": "João Santos",
+    "department": "Finance",
+    "privilege": "standard",
+    "is_privileged": false,
+    "usual_locations": ["Luanda, AO"],
+    "account_status": "active"
+  },
+  {
+    "username": "administrator",
+    "full_name": "Domain Administrator",
+    "department": "IT",
+    "privilege": "domain_admin",
+    "is_privileged": true,
+    "usual_locations": ["Luanda, AO"],
+    "account_status": "active"
+  },
+  {
+    "username": "mcosta",
+    "full_name": "Marta Costa",
+    "department": "Sales",
+    "privilege": "standard",
+    "is_privileged": false,
+    "usual_locations": ["Luanda, AO"],
+    "account_status": "active"
+  },
+  {
+    "username": "svc_scanner",
+    "full_name": "Internal Vulnerability Scanner Service Account",
+    "department": "IT Security",
+    "privilege": "service_account",
+    "is_privileged": false,
+    "usual_locations": ["Luanda, AO"],
+    "account_status": "active",
+    "authorized_tool": "Nessus Internal Scanner",
+    "notes": "Conta de serviço autorizada para varreduras semanais de vulnerabilidade. Ver runbook RB-004."
+  }
+]
